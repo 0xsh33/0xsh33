@@ -19,8 +19,8 @@ Cybersecurity practitioner focused on offensive security, vulnerability assessme
 | Web & API testing | Burp Suite, ffuf |
 | Network reconnaissance | Nmap, Wireshark |
 | Active Directory | BloodHound, Impacket |
-| Exploitation | Metasploit Framework, pwntools |
-| Reverse engineering & debugging | Ghidra, GDB, pwndbg |
+| Exploitation | Metasploit , pwntools |
+| Reverse engineering & debugging | Ghidra, GDB, pwndbg, cutter |
 | Systems | Linux, Windows |
 | Programming & scripting | Python, Bash, JavaScript, SQL |
 | Workflow | Git |
@@ -47,8 +47,7 @@ Cybersecurity practitioner focused on offensive security, vulnerability assessme
 - API Penetration Testing
 - Google Cybersecurity Specialization
 - Automate Cybersecurity Tasks With Python
-- Python for Data Science, AI & Development
-- Kali Linux
+- Python for Data Science, AI & Developments
 
 ## Teaching & Community
 
@@ -69,6 +68,4 @@ Cybersecurity practitioner focused on offensive security, vulnerability assessme
 
 - [GitHub](https://github.com/0xsh33)
 
----
 
-*Committed to responsible security research, continuous hands-on learning, and knowledge sharing.*
